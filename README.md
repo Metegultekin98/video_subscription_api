@@ -145,7 +145,7 @@ Called by Apple for PURCHASE, RENEW, and CANCEL events.
 
 ```bash
 # Clone the repository
-git clone <repo_url>
+git clone https://github.com/Metegultekin98/video_subscription_api.git
 cd video_subscription_api
 
 # Install dependencies
