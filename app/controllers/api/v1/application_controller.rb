@@ -1,0 +1,13 @@
+module Api
+  module V1
+    class ApplicationController < ActionController::API
+      rescue_from ActionController::ParameterMissing do |e|
+        render json: { error: e.message }, status: :bad_request
+      end
+
+      rescue_from ActiveRecord::RecordNotFound do |e|
+        render json: { error: "Not found" }, status: :not_found
+      end
+    end
+  end
+end
